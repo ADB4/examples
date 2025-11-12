@@ -1,5 +1,9 @@
 .App {
   text-align: center;
+  display: flex;
+  height: 100%;
+  width: 100%;
+  background-color: black;
 }
 
 .App-logo {
@@ -7,6 +11,12 @@
   pointer-events: none;
 }
 
+#root {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: black;
+}
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
